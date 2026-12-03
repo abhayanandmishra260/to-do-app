@@ -205,9 +205,30 @@ To deploy your own instance:
 
 ---
 
-## 🎯 Learning Outcomes
+🎯 Learning Outcomes
 
 Through this project, I explored:
 
-- Building full-stack applications using Next.js.
-- Understanding the
+Building full-stack applications using Next.js.
+
+Understanding the Next.js App Router.
+
+Creating backend API routes.
+
+Implementing CRUD operations.
+
+Connecting MongoDB with Mongoose.
+
+Managing database connections.
+
+Integrating frontend and backend using the Fetch API.
+
+Deploying a full-stack application using Vercel.
+
+👨‍💻 Author
+
+Abhayanand Mishra
+
+GitHub: @abhayanandmishra260
+
+⭐ If you find this project useful, consider giving it a star!
