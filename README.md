@@ -2,7 +2,7 @@
 
 A full-stack To-Do application built with **Next.js, React, MongoDB, and Mongoose**. It allows users to manage their daily tasks through a simple interface, with data stored persistently in MongoDB.
 
-🔗 **Live Demo:** https://to-do-app-abhay-31ec.vercel.app/
+🔗 **Live Demo:** [View To-Do App](https://to-do-app-abhay-31ec.vercel.app/)
 
 🔗 **GitHub Repository:** [to-do-app](https://github.com/abhayanandmishra260/to-do-app)
 
