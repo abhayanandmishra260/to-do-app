@@ -3,6 +3,7 @@ import mongoose from "mongoose";
 
 import dbConnect from "@/lib/db";
 import Todo from "@/models/Todo";
+import { deleteCache, TODOS_CACHE_KEY } from "@/lib/cache";
 
 // PATCH: Update an existing todo
 export async function PATCH(request, { params }) {
@@ -49,7 +50,7 @@ export async function PATCH(request, { params }) {
       id,
       updates,
       {
-        new: true,
+        returnDocument: 'after', 
         runValidators: true,
       }
     );
@@ -60,6 +61,7 @@ export async function PATCH(request, { params }) {
         { status: 404 }
       );
     }
+    await deleteCache(TODOS_CACHE_KEY);
 
     return NextResponse.json({ todo });
 
@@ -95,6 +97,7 @@ export async function DELETE(request, { params }) {
         { status: 404 }
       );
     }
+    await deleteCache(TODOS_CACHE_KEY);
 
     return NextResponse.json({
       message: "Todo deleted successfully",
